@@ -1,0 +1,901 @@
+Date,Campaign,Campaign_Type,Ad_Group,Keyword,Match_Type,Device,Impressions,Clicks,Cost_GBP,Conversions,Conversion_Value_GBP
+2026-01-01,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Mobile,126,8,4.96,1,121.58
+2026-01-01,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Desktop,69,5,4.12,0,0.0
+2026-01-01,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Tablet,15,1,0.61,0,0.0
+2026-01-01,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Mobile,117,3,2.29,0,0.0
+2026-01-01,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Desktop,70,2,1.85,0,0.0
+2026-01-01,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Tablet,13,0,0.0,0,0.0
+2026-01-01,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Mobile,83,2,0.81,0,0.0
+2026-01-01,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Desktop,68,2,1.01,0,0.0
+2026-01-01,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Tablet,14,0,0.0,0,0.0
+2026-01-01,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Mobile,76,3,1.59,0,0.0
+2026-01-01,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Desktop,59,2,1.46,0,0.0
+2026-01-01,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Tablet,13,0,0.0,0,0.0
+2026-01-01,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Mobile,90,3,2.71,1,265.02
+2026-01-01,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Desktop,69,4,4.87,0,0.0
+2026-01-01,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Tablet,17,0,0.0,0,0.0
+2026-01-01,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Mobile,87,4,3.43,0,0.0
+2026-01-01,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Desktop,51,2,1.95,0,0.0
+2026-01-01,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Tablet,11,0,0.0,0,0.0
+2026-01-01,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Mobile,70,3,2.07,0,0.0
+2026-01-01,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Desktop,59,1,0.9,0,0.0
+2026-01-01,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Tablet,7,0,0.0,0,0.0
+2026-01-01,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Mobile,56,8,3.28,1,36.68
+2026-01-01,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Desktop,46,3,1.38,0,0.0
+2026-01-01,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Tablet,8,1,0.37,0,0.0
+2026-01-01,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Mobile,67,1,0.63,0,0.0
+2026-01-01,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Desktop,59,1,0.72,0,0.0
+2026-01-01,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Tablet,9,1,0.57,0,0.0
+2026-01-01,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Mobile,68,4,4.24,0,0.0
+2026-01-01,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Desktop,50,1,1.22,0,0.0
+2026-01-01,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Tablet,5,0,0.0,0,0.0
+2026-01-02,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Mobile,138,4,2.49,0,0.0
+2026-01-02,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Desktop,62,2,1.57,0,0.0
+2026-01-02,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Tablet,6,0,0.0,0,0.0
+2026-01-02,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Mobile,105,8,6.01,0,0.0
+2026-01-02,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Desktop,84,6,5.57,0,0.0
+2026-01-02,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Tablet,13,0,0.0,0,0.0
+2026-01-02,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Mobile,82,3,1.3,0,0.0
+2026-01-02,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Desktop,76,4,2.27,1,34.22
+2026-01-02,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Tablet,13,0,0.0,0,0.0
+2026-01-02,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Mobile,89,2,1.22,1,82.69
+2026-01-02,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Desktop,61,6,4.0,0,0.0
+2026-01-02,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Tablet,7,0,0.0,0,0.0
+2026-01-02,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Mobile,95,2,1.81,0,0.0
+2026-01-02,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Desktop,73,5,6.13,0,0.0
+2026-01-02,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Tablet,8,0,0.0,0,0.0
+2026-01-02,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Mobile,98,3,2.74,1,226.31
+2026-01-02,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Desktop,65,2,2.12,0,0.0
+2026-01-02,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Tablet,8,0,0.0,0,0.0
+2026-01-02,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Mobile,66,9,6.63,0,0.0
+2026-01-02,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Desktop,41,3,2.69,0,0.0
+2026-01-02,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Tablet,10,0,0.0,0,0.0
+2026-01-02,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Mobile,76,2,0.74,1,34.76
+2026-01-02,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Desktop,50,1,0.51,0,0.0
+2026-01-02,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Tablet,10,0,0.0,0,0.0
+2026-01-02,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Mobile,74,3,1.85,0,0.0
+2026-01-02,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Desktop,52,2,1.57,0,0.0
+2026-01-02,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Tablet,15,1,0.52,0,0.0
+2026-01-02,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Mobile,57,3,3.21,0,0.0
+2026-01-02,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Desktop,34,5,6.43,0,0.0
+2026-01-02,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Tablet,5,0,0.0,0,0.0
+2026-01-03,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Mobile,121,3,2.07,0,0.0
+2026-01-03,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Desktop,70,3,2.45,0,0.0
+2026-01-03,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Tablet,22,1,0.62,0,0.0
+2026-01-03,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Mobile,119,9,7.7,1,79.36
+2026-01-03,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Desktop,97,5,4.62,1,80.04
+2026-01-03,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Tablet,11,0,0.0,0,0.0
+2026-01-03,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Mobile,106,7,3.16,0,0.0
+2026-01-03,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Desktop,59,3,1.65,1,32.56
+2026-01-03,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Tablet,11,1,0.39,0,0.0
+2026-01-03,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Mobile,95,4,2.39,0,0.0
+2026-01-03,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Desktop,64,3,2.15,1,81.74
+2026-01-03,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Tablet,16,1,0.54,0,0.0
+2026-01-03,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Mobile,124,7,6.6,0,0.0
+2026-01-03,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Desktop,72,1,1.1,0,0.0
+2026-01-03,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Tablet,13,3,2.67,0,0.0
+2026-01-03,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Mobile,92,1,0.81,0,0.0
+2026-01-03,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Desktop,60,4,4.15,1,232.02
+2026-01-03,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Tablet,10,1,0.77,0,0.0
+2026-01-03,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Mobile,76,3,2.17,0,0.0
+2026-01-03,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Desktop,60,4,3.32,0,0.0
+2026-01-03,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Tablet,18,0,0.0,0,0.0
+2026-01-03,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Mobile,69,4,1.5,0,0.0
+2026-01-03,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Desktop,38,1,0.46,0,0.0
+2026-01-03,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Tablet,5,1,0.33,0,0.0
+2026-01-03,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Mobile,92,7,4.06,0,0.0
+2026-01-03,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Desktop,42,0,0.0,0,0.0
+2026-01-03,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Tablet,12,0,0.0,0,0.0
+2026-01-03,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Mobile,73,5,4.86,0,0.0
+2026-01-03,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Desktop,56,2,2.35,0,0.0
+2026-01-03,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Tablet,5,0,0.0,0,0.0
+2026-01-04,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Mobile,140,7,4.39,2,207.18
+2026-01-04,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Desktop,97,7,5.68,0,0.0
+2026-01-04,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Tablet,19,1,0.54,0,0.0
+2026-01-04,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Mobile,118,6,5.0,0,0.0
+2026-01-04,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Desktop,88,5,4.86,1,76.36
+2026-01-04,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Tablet,18,0,0.0,0,0.0
+2026-01-04,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Mobile,95,8,3.46,1,35.57
+2026-01-04,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Desktop,80,6,3.41,0,0.0
+2026-01-04,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Tablet,16,0,0.0,0,0.0
+2026-01-04,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Mobile,93,4,2.32,0,0.0
+2026-01-04,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Desktop,65,1,0.71,1,74.0
+2026-01-04,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Tablet,7,0,0.0,0,0.0
+2026-01-04,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Mobile,109,4,4.15,0,0.0
+2026-01-04,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Desktop,69,5,6.26,1,267.2
+2026-01-04,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Tablet,7,0,0.0,0,0.0
+2026-01-04,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Mobile,94,2,1.79,0,0.0
+2026-01-04,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Desktop,61,4,3.93,0,0.0
+2026-01-04,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Tablet,7,0,0.0,0,0.0
+2026-01-04,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Mobile,88,3,2.16,0,0.0
+2026-01-04,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Desktop,63,3,2.64,0,0.0
+2026-01-04,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Tablet,18,0,0.0,0,0.0
+2026-01-04,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Mobile,50,2,0.79,0,0.0
+2026-01-04,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Desktop,61,1,0.5,0,0.0
+2026-01-04,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Tablet,8,0,0.0,0,0.0
+2026-01-04,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Mobile,77,6,3.64,0,0.0
+2026-01-04,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Desktop,63,2,1.44,0,0.0
+2026-01-04,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Tablet,11,2,1.12,0,0.0
+2026-01-04,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Mobile,68,3,3.14,0,0.0
+2026-01-04,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Desktop,52,1,1.16,0,0.0
+2026-01-04,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Tablet,7,0,0.0,0,0.0
+2026-01-05,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Mobile,142,8,5.68,0,0.0
+2026-01-05,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Desktop,81,4,2.98,1,117.54
+2026-01-05,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Tablet,15,0,0.0,0,0.0
+2026-01-05,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Mobile,109,11,9.39,1,82.13
+2026-01-05,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Desktop,86,3,3.03,0,0.0
+2026-01-05,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Tablet,13,1,0.68,0,0.0
+2026-01-05,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Mobile,105,3,1.3,0,0.0
+2026-01-05,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Desktop,63,8,4.0,1,32.44
+2026-01-05,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Tablet,17,1,0.37,0,0.0
+2026-01-05,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Mobile,94,14,8.01,1,85.44
+2026-01-05,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Desktop,57,0,0.0,0,0.0
+2026-01-05,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Tablet,10,1,0.51,0,0.0
+2026-01-05,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Mobile,84,1,0.9,0,0.0
+2026-01-05,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Desktop,77,4,4.95,0,0.0
+2026-01-05,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Tablet,11,1,0.86,0,0.0
+2026-01-05,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Mobile,76,1,0.79,0,0.0
+2026-01-05,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Desktop,48,1,1.09,0,0.0
+2026-01-05,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Tablet,8,0,0.0,0,0.0
+2026-01-05,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Mobile,80,4,2.86,0,0.0
+2026-01-05,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Desktop,59,1,0.88,0,0.0
+2026-01-05,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Tablet,5,1,0.65,0,0.0
+2026-01-05,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Mobile,69,2,0.78,0,0.0
+2026-01-05,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Desktop,37,1,0.44,0,0.0
+2026-01-05,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Tablet,7,0,0.0,0,0.0
+2026-01-05,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Mobile,86,10,5.8,0,0.0
+2026-01-05,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Desktop,56,5,3.81,1,76.14
+2026-01-05,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Tablet,9,0,0.0,0,0.0
+2026-01-05,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Mobile,67,2,2.07,0,0.0
+2026-01-05,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Desktop,41,1,1.26,0,0.0
+2026-01-05,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Tablet,6,0,0.0,0,0.0
+2026-01-06,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Mobile,131,6,4.24,0,0.0
+2026-01-06,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Desktop,91,5,4.26,0,0.0
+2026-01-06,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Tablet,20,0,0.0,0,0.0
+2026-01-06,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Mobile,124,12,10.44,0,0.0
+2026-01-06,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Desktop,92,6,5.9,2,159.34
+2026-01-06,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Tablet,14,0,0.0,0,0.0
+2026-01-06,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Mobile,89,4,1.76,0,0.0
+2026-01-06,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Desktop,63,2,1.08,0,0.0
+2026-01-06,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Tablet,10,0,0.0,0,0.0
+2026-01-06,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Mobile,94,4,2.26,0,0.0
+2026-01-06,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Desktop,82,3,2.22,1,83.26
+2026-01-06,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Tablet,7,0,0.0,0,0.0
+2026-01-06,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Mobile,97,7,6.56,0,0.0
+2026-01-06,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Desktop,56,3,3.8,1,226.72
+2026-01-06,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Tablet,16,1,0.93,0,0.0
+2026-01-06,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Mobile,82,1,0.79,0,0.0
+2026-01-06,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Desktop,61,1,1.11,0,0.0
+2026-01-06,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Tablet,22,0,0.0,0,0.0
+2026-01-06,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Mobile,89,2,1.5,0,0.0
+2026-01-06,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Desktop,49,2,1.87,0,0.0
+2026-01-06,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Tablet,9,0,0.0,0,0.0
+2026-01-06,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Mobile,69,4,1.48,0,0.0
+2026-01-06,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Desktop,48,0,0.0,0,0.0
+2026-01-06,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Tablet,14,0,0.0,0,0.0
+2026-01-06,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Mobile,93,7,4.14,0,0.0
+2026-01-06,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Desktop,66,1,0.74,0,0.0
+2026-01-06,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Tablet,8,0,0.0,0,0.0
+2026-01-06,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Mobile,71,4,3.88,0,0.0
+2026-01-06,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Desktop,43,1,1.19,0,0.0
+2026-01-06,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Tablet,13,0,0.0,0,0.0
+2026-01-07,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Mobile,127,4,2.77,2,247.15
+2026-01-07,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Desktop,100,3,2.46,0,0.0
+2026-01-07,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Tablet,13,0,0.0,0,0.0
+2026-01-07,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Mobile,122,9,7.01,0,0.0
+2026-01-07,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Desktop,89,8,7.59,0,0.0
+2026-01-07,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Tablet,13,0,0.0,0,0.0
+2026-01-07,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Mobile,86,2,0.87,0,0.0
+2026-01-07,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Desktop,58,5,2.75,2,66.8
+2026-01-07,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Tablet,11,1,0.41,0,0.0
+2026-01-07,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Mobile,81,5,3.04,0,0.0
+2026-01-07,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Desktop,57,2,1.33,0,0.0
+2026-01-07,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Tablet,8,0,0.0,0,0.0
+2026-01-07,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Mobile,92,3,2.95,0,0.0
+2026-01-07,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Desktop,86,5,5.91,0,0.0
+2026-01-07,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Tablet,10,0,0.0,0,0.0
+2026-01-07,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Mobile,78,3,2.41,1,255.87
+2026-01-07,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Desktop,56,6,5.78,1,234.42
+2026-01-07,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Tablet,14,1,0.73,0,0.0
+2026-01-07,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Mobile,80,2,1.48,0,0.0
+2026-01-07,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Desktop,49,1,0.94,0,0.0
+2026-01-07,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Tablet,10,1,0.64,0,0.0
+2026-01-07,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Mobile,79,2,0.83,0,0.0
+2026-01-07,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Desktop,41,0,0.0,0,0.0
+2026-01-07,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Tablet,12,0,0.0,0,0.0
+2026-01-07,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Mobile,76,1,0.65,0,0.0
+2026-01-07,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Desktop,68,2,1.54,0,0.0
+2026-01-07,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Tablet,6,0,0.0,0,0.0
+2026-01-07,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Mobile,52,3,2.91,0,0.0
+2026-01-07,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Desktop,45,3,3.69,0,0.0
+2026-01-07,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Tablet,9,0,0.0,0,0.0
+2026-01-08,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Mobile,114,6,3.92,0,0.0
+2026-01-08,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Desktop,87,11,8.48,0,0.0
+2026-01-08,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Tablet,24,2,1.14,1,126.16
+2026-01-08,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Mobile,133,6,4.89,0,0.0
+2026-01-08,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Desktop,78,3,2.78,1,77.16
+2026-01-08,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Tablet,11,0,0.0,0,0.0
+2026-01-08,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Mobile,89,5,2.04,0,0.0
+2026-01-08,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Desktop,65,4,2.29,0,0.0
+2026-01-08,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Tablet,13,1,0.41,0,0.0
+2026-01-08,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Mobile,85,3,1.59,0,0.0
+2026-01-08,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Desktop,61,4,2.92,0,0.0
+2026-01-08,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Tablet,13,0,0.0,0,0.0
+2026-01-08,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Mobile,124,10,10.29,0,0.0
+2026-01-08,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Desktop,80,2,2.38,0,0.0
+2026-01-08,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Tablet,12,2,1.79,0,0.0
+2026-01-08,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Mobile,85,2,1.79,0,0.0
+2026-01-08,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Desktop,62,3,3.33,0,0.0
+2026-01-08,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Tablet,9,0,0.0,0,0.0
+2026-01-08,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Mobile,76,7,5.14,1,77.83
+2026-01-08,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Desktop,43,0,0.0,0,0.0
+2026-01-08,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Tablet,7,0,0.0,0,0.0
+2026-01-08,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Mobile,68,0,0.0,0,0.0
+2026-01-08,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Desktop,38,0,0.0,0,0.0
+2026-01-08,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Tablet,10,1,0.33,1,33.83
+2026-01-08,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Mobile,69,2,1.25,0,0.0
+2026-01-08,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Desktop,50,2,1.47,0,0.0
+2026-01-08,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Tablet,21,0,0.0,0,0.0
+2026-01-08,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Mobile,57,1,0.99,0,0.0
+2026-01-08,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Desktop,53,3,3.6,0,0.0
+2026-01-08,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Tablet,11,0,0.0,0,0.0
+2026-01-09,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Mobile,118,3,1.92,0,0.0
+2026-01-09,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Desktop,84,3,2.26,0,0.0
+2026-01-09,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Tablet,16,1,0.62,0,0.0
+2026-01-09,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Mobile,125,11,8.33,1,71.66
+2026-01-09,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Desktop,84,6,6.01,0,0.0
+2026-01-09,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Tablet,14,0,0.0,0,0.0
+2026-01-09,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Mobile,89,4,1.77,0,0.0
+2026-01-09,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Desktop,56,2,1.13,1,35.94
+2026-01-09,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Tablet,8,1,0.4,0,0.0
+2026-01-09,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Mobile,92,4,2.4,0,0.0
+2026-01-09,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Desktop,67,6,3.96,0,0.0
+2026-01-09,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Tablet,11,4,2.02,0,0.0
+2026-01-09,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Mobile,84,7,6.56,0,0.0
+2026-01-09,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Desktop,63,0,0.0,0,0.0
+2026-01-09,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Tablet,8,0,0.0,0,0.0
+2026-01-09,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Mobile,79,2,1.73,0,0.0
+2026-01-09,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Desktop,66,6,6.2,1,223.38
+2026-01-09,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Tablet,10,0,0.0,0,0.0
+2026-01-09,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Mobile,82,6,4.39,0,0.0
+2026-01-09,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Desktop,62,1,0.92,0,0.0
+2026-01-09,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Tablet,11,0,0.0,0,0.0
+2026-01-09,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Mobile,77,4,1.5,0,0.0
+2026-01-09,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Desktop,37,1,0.45,0,0.0
+2026-01-09,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Tablet,5,1,0.33,0,0.0
+2026-01-09,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Mobile,83,2,1.24,0,0.0
+2026-01-09,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Desktop,57,0,0.0,0,0.0
+2026-01-09,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Tablet,14,0,0.0,0,0.0
+2026-01-09,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Mobile,64,2,2.18,0,0.0
+2026-01-09,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Desktop,45,2,2.37,0,0.0
+2026-01-09,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Tablet,8,1,0.86,0,0.0
+2026-01-10,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Mobile,119,5,3.05,2,218.85
+2026-01-10,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Desktop,87,4,3.38,1,122.03
+2026-01-10,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Tablet,14,0,0.0,0,0.0
+2026-01-10,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Mobile,127,4,3.1,0,0.0
+2026-01-10,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Desktop,77,2,2.1,0,0.0
+2026-01-10,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Tablet,18,1,0.73,0,0.0
+2026-01-10,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Mobile,109,7,3.34,0,0.0
+2026-01-10,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Desktop,73,3,1.63,0,0.0
+2026-01-10,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Tablet,15,0,0.0,0,0.0
+2026-01-10,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Mobile,102,2,1.16,0,0.0
+2026-01-10,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Desktop,72,3,2.2,0,0.0
+2026-01-10,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Tablet,5,0,0.0,0,0.0
+2026-01-10,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Mobile,97,3,3.02,0,0.0
+2026-01-10,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Desktop,100,6,7.49,0,0.0
+2026-01-10,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Tablet,18,1,0.92,0,0.0
+2026-01-10,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Mobile,115,6,5.05,0,0.0
+2026-01-10,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Desktop,59,1,1.04,0,0.0
+2026-01-10,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Tablet,11,0,0.0,0,0.0
+2026-01-10,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Mobile,88,5,3.31,0,0.0
+2026-01-10,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Desktop,55,2,1.73,0,0.0
+2026-01-10,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Tablet,7,0,0.0,0,0.0
+2026-01-10,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Mobile,73,2,0.77,0,0.0
+2026-01-10,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Desktop,60,2,0.87,0,0.0
+2026-01-10,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Tablet,10,1,0.32,0,0.0
+2026-01-10,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Mobile,73,3,1.83,0,0.0
+2026-01-10,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Desktop,66,5,3.56,1,85.03
+2026-01-10,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Tablet,10,1,0.52,0,0.0
+2026-01-10,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Mobile,77,5,5.05,0,0.0
+2026-01-10,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Desktop,52,1,1.19,0,0.0
+2026-01-10,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Tablet,15,1,0.97,0,0.0
+2026-01-11,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Mobile,138,7,4.34,1,112.62
+2026-01-11,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Desktop,93,6,5.14,0,0.0
+2026-01-11,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Tablet,19,0,0.0,0,0.0
+2026-01-11,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Mobile,140,10,8.55,0,0.0
+2026-01-11,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Desktop,96,4,3.95,0,0.0
+2026-01-11,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Tablet,12,0,0.0,0,0.0
+2026-01-11,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Mobile,103,6,2.82,0,0.0
+2026-01-11,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Desktop,67,2,1.08,0,0.0
+2026-01-11,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Tablet,14,0,0.0,0,0.0
+2026-01-11,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Mobile,88,0,0.0,0,0.0
+2026-01-11,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Desktop,64,3,2.15,0,0.0
+2026-01-11,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Tablet,9,1,0.48,0,0.0
+2026-01-11,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Mobile,102,2,2.05,0,0.0
+2026-01-11,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Desktop,82,6,6.61,0,0.0
+2026-01-11,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Tablet,14,2,1.63,0,0.0
+2026-01-11,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Mobile,103,5,4.07,0,0.0
+2026-01-11,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Desktop,69,3,3.18,1,239.39
+2026-01-11,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Tablet,16,3,2.39,0,0.0
+2026-01-11,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Mobile,89,4,2.67,0,0.0
+2026-01-11,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Desktop,54,1,0.81,0,0.0
+2026-01-11,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Tablet,8,1,0.62,0,0.0
+2026-01-11,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Mobile,77,6,2.22,0,0.0
+2026-01-11,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Desktop,58,2,0.92,0,0.0
+2026-01-11,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Tablet,8,1,0.33,0,0.0
+2026-01-11,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Mobile,87,3,1.88,0,0.0
+2026-01-11,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Desktop,51,4,2.82,0,0.0
+2026-01-11,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Tablet,9,0,0.0,0,0.0
+2026-01-11,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Mobile,63,2,2.04,0,0.0
+2026-01-11,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Desktop,40,4,5.02,1,224.83
+2026-01-11,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Tablet,11,0,0.0,0,0.0
+2026-01-12,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Mobile,129,4,2.8,0,0.0
+2026-01-12,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Desktop,90,5,4.09,0,0.0
+2026-01-12,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Tablet,12,1,0.59,0,0.0
+2026-01-12,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Mobile,104,4,3.2,0,0.0
+2026-01-12,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Desktop,90,3,3.15,0,0.0
+2026-01-12,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Tablet,26,0,0.0,0,0.0
+2026-01-12,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Mobile,96,6,2.49,0,0.0
+2026-01-12,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Desktop,68,6,3.28,0,0.0
+2026-01-12,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Tablet,5,0,0.0,0,0.0
+2026-01-12,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Mobile,99,5,2.84,0,0.0
+2026-01-12,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Desktop,49,1,0.72,0,0.0
+2026-01-12,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Tablet,6,0,0.0,0,0.0
+2026-01-12,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Mobile,92,2,1.88,0,0.0
+2026-01-12,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Desktop,67,1,1.13,0,0.0
+2026-01-12,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Tablet,16,0,0.0,0,0.0
+2026-01-12,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Mobile,87,5,4.2,1,243.09
+2026-01-12,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Desktop,61,4,3.86,0,0.0
+2026-01-12,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Tablet,11,0,0.0,0,0.0
+2026-01-12,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Mobile,67,3,2.12,0,0.0
+2026-01-12,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Desktop,58,5,4.25,0,0.0
+2026-01-12,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Tablet,14,0,0.0,0,0.0
+2026-01-12,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Mobile,88,7,2.77,0,0.0
+2026-01-12,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Desktop,41,1,0.49,0,0.0
+2026-01-12,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Tablet,6,0,0.0,0,0.0
+2026-01-12,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Mobile,77,1,0.65,0,0.0
+2026-01-12,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Desktop,61,1,0.82,0,0.0
+2026-01-12,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Tablet,12,0,0.0,0,0.0
+2026-01-12,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Mobile,53,0,0.0,0,0.0
+2026-01-12,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Desktop,36,2,2.3,0,0.0
+2026-01-12,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Tablet,8,1,0.87,0,0.0
+2026-01-13,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Mobile,103,3,1.92,0,0.0
+2026-01-13,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Desktop,90,4,3.02,1,121.01
+2026-01-13,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Tablet,22,2,1.17,0,0.0
+2026-01-13,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Mobile,95,8,6.57,1,75.73
+2026-01-13,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Desktop,73,5,5.08,1,80.76
+2026-01-13,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Tablet,10,0,0.0,0,0.0
+2026-01-13,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Mobile,82,4,1.73,1,34.43
+2026-01-13,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Desktop,78,4,2.1,1,33.81
+2026-01-13,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Tablet,9,1,0.37,0,0.0
+2026-01-13,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Mobile,71,3,1.67,0,0.0
+2026-01-13,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Desktop,78,4,2.84,0,0.0
+2026-01-13,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Tablet,11,0,0.0,0,0.0
+2026-01-13,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Mobile,82,4,3.82,0,0.0
+2026-01-13,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Desktop,73,2,2.53,0,0.0
+2026-01-13,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Tablet,10,0,0.0,0,0.0
+2026-01-13,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Mobile,85,7,5.97,0,0.0
+2026-01-13,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Desktop,63,1,0.95,0,0.0
+2026-01-13,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Tablet,10,0,0.0,0,0.0
+2026-01-13,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Mobile,66,3,2.28,0,0.0
+2026-01-13,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Desktop,58,2,1.8,0,0.0
+2026-01-13,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Tablet,5,0,0.0,0,0.0
+2026-01-13,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Mobile,72,3,1.17,0,0.0
+2026-01-13,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Desktop,51,2,1.0,0,0.0
+2026-01-13,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Tablet,9,0,0.0,0,0.0
+2026-01-13,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Mobile,72,7,4.05,1,71.37
+2026-01-13,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Desktop,43,0,0.0,0,0.0
+2026-01-13,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Tablet,9,0,0.0,0,0.0
+2026-01-13,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Mobile,59,1,1.02,0,0.0
+2026-01-13,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Desktop,51,5,5.91,0,0.0
+2026-01-13,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Tablet,5,0,0.0,0,0.0
+2026-01-14,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Mobile,129,8,5.35,0,0.0
+2026-01-14,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Desktop,97,4,3.38,0,0.0
+2026-01-14,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Tablet,19,0,0.0,0,0.0
+2026-01-14,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Mobile,112,6,5.11,1,79.0
+2026-01-14,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Desktop,75,4,4.07,0,0.0
+2026-01-14,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Tablet,10,0,0.0,0,0.0
+2026-01-14,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Mobile,101,5,2.33,0,0.0
+2026-01-14,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Desktop,66,3,1.69,0,0.0
+2026-01-14,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Tablet,14,0,0.0,0,0.0
+2026-01-14,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Mobile,73,3,1.6,0,0.0
+2026-01-14,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Desktop,42,1,0.72,0,0.0
+2026-01-14,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Tablet,7,0,0.0,0,0.0
+2026-01-14,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Mobile,95,2,2.04,0,0.0
+2026-01-14,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Desktop,67,2,2.51,0,0.0
+2026-01-14,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Tablet,12,2,1.81,0,0.0
+2026-01-14,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Mobile,76,2,1.68,0,0.0
+2026-01-14,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Desktop,51,3,3.24,0,0.0
+2026-01-14,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Tablet,14,1,0.73,0,0.0
+2026-01-14,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Mobile,58,5,3.81,0,0.0
+2026-01-14,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Desktop,40,4,3.22,0,0.0
+2026-01-14,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Tablet,12,1,0.66,0,0.0
+2026-01-14,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Mobile,71,7,2.75,0,0.0
+2026-01-14,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Desktop,54,3,1.36,0,0.0
+2026-01-14,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Tablet,7,0,0.0,0,0.0
+2026-01-14,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Mobile,75,2,1.33,0,0.0
+2026-01-14,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Desktop,51,1,0.77,0,0.0
+2026-01-14,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Tablet,9,0,0.0,0,0.0
+2026-01-14,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Mobile,65,2,1.89,0,0.0
+2026-01-14,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Desktop,39,1,1.31,0,0.0
+2026-01-14,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Tablet,9,1,0.94,0,0.0
+2026-01-15,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Mobile,122,6,4.18,1,109.23
+2026-01-15,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Desktop,87,7,5.71,0,0.0
+2026-01-15,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Tablet,12,0,0.0,0,0.0
+2026-01-15,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Mobile,109,5,4.29,0,0.0
+2026-01-15,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Desktop,75,4,3.84,0,0.0
+2026-01-15,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Tablet,12,0,0.0,0,0.0
+2026-01-15,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Mobile,94,10,4.54,1,33.94
+2026-01-15,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Desktop,67,7,3.51,1,32.14
+2026-01-15,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Tablet,20,1,0.38,0,0.0
+2026-01-15,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Mobile,86,6,3.38,0,0.0
+2026-01-15,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Desktop,54,1,0.71,0,0.0
+2026-01-15,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Tablet,11,0,0.0,0,0.0
+2026-01-15,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Mobile,88,5,4.93,0,0.0
+2026-01-15,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Desktop,66,5,6.0,0,0.0
+2026-01-15,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Tablet,12,0,0.0,0,0.0
+2026-01-15,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Mobile,85,4,3.63,0,0.0
+2026-01-15,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Desktop,49,1,1.01,0,0.0
+2026-01-15,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Tablet,13,0,0.0,0,0.0
+2026-01-15,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Mobile,67,3,2.07,0,0.0
+2026-01-15,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Desktop,42,6,5.17,1,70.51
+2026-01-15,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Tablet,11,0,0.0,0,0.0
+2026-01-15,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Mobile,61,1,0.36,0,0.0
+2026-01-15,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Desktop,43,4,1.9,0,0.0
+2026-01-15,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Tablet,10,0,0.0,0,0.0
+2026-01-15,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Mobile,76,1,0.63,0,0.0
+2026-01-15,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Desktop,52,1,0.72,0,0.0
+2026-01-15,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Tablet,9,1,0.52,0,0.0
+2026-01-15,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Mobile,66,0,0.0,0,0.0
+2026-01-15,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Desktop,34,0,0.0,0,0.0
+2026-01-15,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Tablet,7,0,0.0,0,0.0
+2026-01-16,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Mobile,113,3,1.83,0,0.0
+2026-01-16,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Desktop,71,5,3.86,0,0.0
+2026-01-16,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Tablet,10,0,0.0,0,0.0
+2026-01-16,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Mobile,108,5,3.78,0,0.0
+2026-01-16,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Desktop,69,7,7.07,0,0.0
+2026-01-16,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Tablet,14,1,0.68,0,0.0
+2026-01-16,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Mobile,85,6,2.49,0,0.0
+2026-01-16,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Desktop,54,3,1.73,0,0.0
+2026-01-16,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Tablet,10,1,0.37,0,0.0
+2026-01-16,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Mobile,77,2,1.12,0,0.0
+2026-01-16,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Desktop,61,2,1.36,0,0.0
+2026-01-16,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Tablet,11,0,0.0,0,0.0
+2026-01-16,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Mobile,83,3,2.95,0,0.0
+2026-01-16,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Desktop,68,4,4.4,0,0.0
+2026-01-16,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Tablet,12,1,0.86,0,0.0
+2026-01-16,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Mobile,90,7,6.21,0,0.0
+2026-01-16,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Desktop,46,3,3.29,0,0.0
+2026-01-16,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Tablet,10,0,0.0,0,0.0
+2026-01-16,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Mobile,67,2,1.43,0,0.0
+2026-01-16,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Desktop,47,2,1.73,0,0.0
+2026-01-16,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Tablet,9,0,0.0,0,0.0
+2026-01-16,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Mobile,60,4,1.67,1,35.54
+2026-01-16,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Desktop,36,4,1.97,0,0.0
+2026-01-16,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Tablet,7,0,0.0,0,0.0
+2026-01-16,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Mobile,61,4,2.38,0,0.0
+2026-01-16,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Desktop,56,1,0.77,0,0.0
+2026-01-16,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Tablet,6,0,0.0,0,0.0
+2026-01-16,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Mobile,88,5,4.71,0,0.0
+2026-01-16,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Desktop,42,3,3.68,0,0.0
+2026-01-16,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Tablet,5,0,0.0,0,0.0
+2026-01-17,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Mobile,126,10,7.03,1,119.27
+2026-01-17,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Desktop,88,6,5.04,0,0.0
+2026-01-17,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Tablet,21,0,0.0,0,0.0
+2026-01-17,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Mobile,121,5,4.31,2,159.27
+2026-01-17,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Desktop,66,3,3.1,0,0.0
+2026-01-17,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Tablet,15,1,0.78,0,0.0
+2026-01-17,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Mobile,98,7,3.1,0,0.0
+2026-01-17,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Desktop,83,4,2.26,0,0.0
+2026-01-17,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Tablet,9,1,0.42,0,0.0
+2026-01-17,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Mobile,74,1,0.53,0,0.0
+2026-01-17,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Desktop,53,1,0.72,0,0.0
+2026-01-17,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Tablet,12,0,0.0,0,0.0
+2026-01-17,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Mobile,96,3,2.92,1,256.99
+2026-01-17,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Desktop,59,1,1.16,0,0.0
+2026-01-17,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Tablet,9,0,0.0,0,0.0
+2026-01-17,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Mobile,87,3,2.68,0,0.0
+2026-01-17,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Desktop,65,3,3.1,0,0.0
+2026-01-17,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Tablet,7,0,0.0,0,0.0
+2026-01-17,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Mobile,79,6,4.07,0,0.0
+2026-01-17,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Desktop,44,2,1.61,0,0.0
+2026-01-17,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Tablet,7,0,0.0,0,0.0
+2026-01-17,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Mobile,73,3,1.12,0,0.0
+2026-01-17,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Desktop,39,2,0.95,0,0.0
+2026-01-17,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Tablet,8,0,0.0,0,0.0
+2026-01-17,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Mobile,71,2,1.33,0,0.0
+2026-01-17,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Desktop,56,1,0.8,0,0.0
+2026-01-17,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Tablet,13,0,0.0,0,0.0
+2026-01-17,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Mobile,67,8,7.59,0,0.0
+2026-01-17,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Desktop,46,0,0.0,0,0.0
+2026-01-17,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Tablet,9,0,0.0,0,0.0
+2026-01-18,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Mobile,117,7,4.9,0,0.0
+2026-01-18,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Desktop,92,5,3.91,0,0.0
+2026-01-18,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Tablet,21,0,0.0,0,0.0
+2026-01-18,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Mobile,111,5,4.19,0,0.0
+2026-01-18,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Desktop,73,5,4.55,2,147.97
+2026-01-18,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Tablet,12,1,0.75,0,0.0
+2026-01-18,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Mobile,90,4,1.86,0,0.0
+2026-01-18,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Desktop,66,5,2.84,0,0.0
+2026-01-18,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Tablet,12,1,0.38,0,0.0
+2026-01-18,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Mobile,88,4,2.33,1,80.37
+2026-01-18,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Desktop,67,2,1.3,0,0.0
+2026-01-18,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Tablet,13,0,0.0,0,0.0
+2026-01-18,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Mobile,101,5,5.14,0,0.0
+2026-01-18,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Desktop,65,1,1.17,0,0.0
+2026-01-18,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Tablet,5,0,0.0,0,0.0
+2026-01-18,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Mobile,85,9,8.13,0,0.0
+2026-01-18,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Desktop,68,1,1.02,0,0.0
+2026-01-18,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Tablet,12,1,0.75,0,0.0
+2026-01-18,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Mobile,84,3,2.03,0,0.0
+2026-01-18,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Desktop,55,1,0.81,1,70.93
+2026-01-18,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Tablet,15,1,0.69,0,0.0
+2026-01-18,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Mobile,59,2,0.73,0,0.0
+2026-01-18,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Desktop,51,1,0.46,0,0.0
+2026-01-18,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Tablet,8,0,0.0,0,0.0
+2026-01-18,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Mobile,95,1,0.59,0,0.0
+2026-01-18,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Desktop,62,0,0.0,0,0.0
+2026-01-18,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Tablet,5,0,0.0,0,0.0
+2026-01-18,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Mobile,65,2,2.0,0,0.0
+2026-01-18,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Desktop,39,1,1.13,0,0.0
+2026-01-18,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Tablet,11,0,0.0,0,0.0
+2026-01-19,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Mobile,136,4,2.64,0,0.0
+2026-01-19,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Desktop,68,4,3.34,0,0.0
+2026-01-19,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Tablet,15,0,0.0,0,0.0
+2026-01-19,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Mobile,93,6,5.02,0,0.0
+2026-01-19,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Desktop,68,3,3.09,0,0.0
+2026-01-19,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Tablet,15,1,0.67,0,0.0
+2026-01-19,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Mobile,96,4,1.74,0,0.0
+2026-01-19,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Desktop,48,3,1.69,0,0.0
+2026-01-19,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Tablet,10,0,0.0,0,0.0
+2026-01-19,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Mobile,87,3,1.64,0,0.0
+2026-01-19,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Desktop,49,2,1.4,0,0.0
+2026-01-19,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Tablet,9,0,0.0,0,0.0
+2026-01-19,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Mobile,75,10,9.23,0,0.0
+2026-01-19,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Desktop,66,2,2.5,0,0.0
+2026-01-19,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Tablet,8,0,0.0,0,0.0
+2026-01-19,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Mobile,67,2,1.81,0,0.0
+2026-01-19,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Desktop,55,2,1.95,0,0.0
+2026-01-19,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Tablet,10,0,0.0,0,0.0
+2026-01-19,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Mobile,49,2,1.5,0,0.0
+2026-01-19,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Desktop,50,1,0.94,0,0.0
+2026-01-19,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Tablet,6,0,0.0,0,0.0
+2026-01-19,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Mobile,65,2,0.82,0,0.0
+2026-01-19,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Desktop,37,4,1.8,0,0.0
+2026-01-19,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Tablet,5,0,0.0,0,0.0
+2026-01-19,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Mobile,61,3,1.79,0,0.0
+2026-01-19,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Desktop,32,2,1.57,0,0.0
+2026-01-19,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Tablet,13,0,0.0,0,0.0
+2026-01-19,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Mobile,67,3,2.89,0,0.0
+2026-01-19,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Desktop,45,1,1.21,1,231.75
+2026-01-19,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Tablet,8,0,0.0,0,0.0
+2026-01-20,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Mobile,97,7,4.65,0,0.0
+2026-01-20,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Desktop,75,3,2.42,0,0.0
+2026-01-20,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Tablet,9,0,0.0,0,0.0
+2026-01-20,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Mobile,119,7,6.06,0,0.0
+2026-01-20,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Desktop,65,4,4.06,1,83.64
+2026-01-20,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Tablet,13,0,0.0,0,0.0
+2026-01-20,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Mobile,77,3,1.35,1,31.39
+2026-01-20,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Desktop,71,1,0.54,0,0.0
+2026-01-20,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Tablet,11,0,0.0,0,0.0
+2026-01-20,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Mobile,73,3,1.81,0,0.0
+2026-01-20,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Desktop,48,2,1.35,0,0.0
+2026-01-20,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Tablet,15,0,0.0,0,0.0
+2026-01-20,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Mobile,79,2,1.96,0,0.0
+2026-01-20,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Desktop,76,3,3.66,0,0.0
+2026-01-20,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Tablet,9,1,0.8,0,0.0
+2026-01-20,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Mobile,75,0,0.0,0,0.0
+2026-01-20,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Desktop,62,3,2.9,1,268.24
+2026-01-20,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Tablet,8,0,0.0,0,0.0
+2026-01-20,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Mobile,64,6,4.24,0,0.0
+2026-01-20,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Desktop,41,2,1.64,0,0.0
+2026-01-20,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Tablet,5,0,0.0,0,0.0
+2026-01-20,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Mobile,66,1,0.38,0,0.0
+2026-01-20,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Desktop,38,2,0.94,0,0.0
+2026-01-20,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Tablet,9,0,0.0,0,0.0
+2026-01-20,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Mobile,51,5,3.12,1,83.07
+2026-01-20,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Desktop,57,3,2.37,0,0.0
+2026-01-20,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Tablet,9,1,0.57,0,0.0
+2026-01-20,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Mobile,51,2,2.06,0,0.0
+2026-01-20,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Desktop,35,1,1.18,0,0.0
+2026-01-20,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Tablet,5,0,0.0,0,0.0
+2026-01-21,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Mobile,111,4,2.76,0,0.0
+2026-01-21,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Desktop,71,4,3.4,0,0.0
+2026-01-21,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Tablet,19,0,0.0,0,0.0
+2026-01-21,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Mobile,107,10,8.65,0,0.0
+2026-01-21,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Desktop,77,2,2.1,1,76.87
+2026-01-21,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Tablet,11,0,0.0,0,0.0
+2026-01-21,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Mobile,75,6,2.53,1,31.88
+2026-01-21,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Desktop,51,1,0.53,0,0.0
+2026-01-21,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Tablet,10,0,0.0,0,0.0
+2026-01-21,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Mobile,69,3,1.77,0,0.0
+2026-01-21,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Desktop,61,2,1.32,0,0.0
+2026-01-21,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Tablet,6,0,0.0,0,0.0
+2026-01-21,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Mobile,89,4,3.82,0,0.0
+2026-01-21,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Desktop,51,3,3.66,0,0.0
+2026-01-21,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Tablet,9,0,0.0,0,0.0
+2026-01-21,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Mobile,90,4,3.22,0,0.0
+2026-01-21,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Desktop,40,2,2.16,0,0.0
+2026-01-21,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Tablet,7,2,1.39,0,0.0
+2026-01-21,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Mobile,76,4,2.78,0,0.0
+2026-01-21,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Desktop,53,2,1.61,0,0.0
+2026-01-21,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Tablet,8,0,0.0,0,0.0
+2026-01-21,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Mobile,52,3,1.15,0,0.0
+2026-01-21,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Desktop,38,3,1.38,0,0.0
+2026-01-21,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Tablet,5,0,0.0,0,0.0
+2026-01-21,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Mobile,72,2,1.16,0,0.0
+2026-01-21,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Desktop,57,3,2.16,0,0.0
+2026-01-21,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Tablet,7,0,0.0,0,0.0
+2026-01-21,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Mobile,65,2,1.97,0,0.0
+2026-01-21,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Desktop,40,1,1.22,0,0.0
+2026-01-21,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Tablet,10,0,0.0,0,0.0
+2026-01-22,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Mobile,101,3,1.97,0,0.0
+2026-01-22,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Desktop,73,4,2.97,0,0.0
+2026-01-22,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Tablet,6,0,0.0,0,0.0
+2026-01-22,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Mobile,104,3,2.45,0,0.0
+2026-01-22,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Desktop,65,3,2.76,0,0.0
+2026-01-22,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Tablet,12,0,0.0,0,0.0
+2026-01-22,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Mobile,70,0,0.0,0,0.0
+2026-01-22,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Desktop,61,4,2.26,1,33.06
+2026-01-22,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Tablet,11,0,0.0,0,0.0
+2026-01-22,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Mobile,89,4,2.25,0,0.0
+2026-01-22,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Desktop,54,4,2.89,0,0.0
+2026-01-22,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Tablet,7,1,0.47,0,0.0
+2026-01-22,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Mobile,72,9,8.14,0,0.0
+2026-01-22,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Desktop,63,2,2.27,0,0.0
+2026-01-22,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Tablet,12,0,0.0,0,0.0
+2026-01-22,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Mobile,86,2,1.82,1,222.3
+2026-01-22,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Desktop,48,0,0.0,0,0.0
+2026-01-22,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Tablet,8,0,0.0,0,0.0
+2026-01-22,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Mobile,58,0,0.0,0,0.0
+2026-01-22,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Desktop,53,4,3.67,0,0.0
+2026-01-22,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Tablet,9,1,0.65,0,0.0
+2026-01-22,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Mobile,69,4,1.44,0,0.0
+2026-01-22,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Desktop,48,1,0.46,0,0.0
+2026-01-22,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Tablet,8,0,0.0,0,0.0
+2026-01-22,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Mobile,69,2,1.22,0,0.0
+2026-01-22,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Desktop,41,6,4.84,0,0.0
+2026-01-22,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Tablet,10,1,0.52,0,0.0
+2026-01-22,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Mobile,46,1,1.03,0,0.0
+2026-01-22,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Desktop,35,3,3.69,0,0.0
+2026-01-22,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Tablet,6,0,0.0,0,0.0
+2026-01-23,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Mobile,119,7,4.61,0,0.0
+2026-01-23,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Desktop,69,1,0.81,0,0.0
+2026-01-23,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Tablet,17,0,0.0,0,0.0
+2026-01-23,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Mobile,93,7,5.95,0,0.0
+2026-01-23,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Desktop,62,2,1.99,0,0.0
+2026-01-23,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Tablet,14,0,0.0,0,0.0
+2026-01-23,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Mobile,78,4,1.75,0,0.0
+2026-01-23,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Desktop,57,2,0.99,0,0.0
+2026-01-23,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Tablet,12,0,0.0,0,0.0
+2026-01-23,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Mobile,57,7,3.81,0,0.0
+2026-01-23,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Desktop,57,4,2.7,0,0.0
+2026-01-23,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Tablet,14,0,0.0,0,0.0
+2026-01-23,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Mobile,97,6,5.98,0,0.0
+2026-01-23,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Desktop,44,2,2.52,0,0.0
+2026-01-23,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Tablet,15,1,0.82,0,0.0
+2026-01-23,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Mobile,67,2,1.56,1,246.41
+2026-01-23,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Desktop,48,1,1.03,0,0.0
+2026-01-23,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Tablet,5,0,0.0,0,0.0
+2026-01-23,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Mobile,55,4,2.86,0,0.0
+2026-01-23,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Desktop,56,1,0.92,0,0.0
+2026-01-23,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Tablet,5,0,0.0,0,0.0
+2026-01-23,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Mobile,57,1,0.39,1,33.15
+2026-01-23,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Desktop,29,0,0.0,0,0.0
+2026-01-23,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Tablet,8,1,0.34,0,0.0
+2026-01-23,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Mobile,79,3,1.93,0,0.0
+2026-01-23,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Desktop,42,0,0.0,0,0.0
+2026-01-23,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Tablet,7,0,0.0,0,0.0
+2026-01-23,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Mobile,62,3,3.18,0,0.0
+2026-01-23,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Desktop,37,0,0.0,0,0.0
+2026-01-23,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Tablet,11,0,0.0,0,0.0
+2026-01-24,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Mobile,117,5,3.48,0,0.0
+2026-01-24,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Desktop,90,4,3.4,0,0.0
+2026-01-24,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Tablet,19,3,1.77,0,0.0
+2026-01-24,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Mobile,98,4,3.0,0,0.0
+2026-01-24,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Desktop,74,2,1.98,0,0.0
+2026-01-24,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Tablet,13,0,0.0,0,0.0
+2026-01-24,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Mobile,86,7,3.09,0,0.0
+2026-01-24,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Desktop,49,4,2.17,0,0.0
+2026-01-24,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Tablet,15,2,0.85,0,0.0
+2026-01-24,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Mobile,78,6,3.65,0,0.0
+2026-01-24,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Desktop,54,0,0.0,0,0.0
+2026-01-24,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Tablet,5,0,0.0,0,0.0
+2026-01-24,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Mobile,103,6,5.39,0,0.0
+2026-01-24,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Desktop,53,2,2.53,0,0.0
+2026-01-24,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Tablet,14,0,0.0,0,0.0
+2026-01-24,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Mobile,88,6,4.96,0,0.0
+2026-01-24,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Desktop,74,3,3.11,0,0.0
+2026-01-24,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Tablet,8,0,0.0,0,0.0
+2026-01-24,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Mobile,74,3,2.31,0,0.0
+2026-01-24,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Desktop,47,0,0.0,0,0.0
+2026-01-24,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Tablet,16,0,0.0,0,0.0
+2026-01-24,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Mobile,78,2,0.78,0,0.0
+2026-01-24,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Desktop,42,3,1.36,0,0.0
+2026-01-24,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Tablet,8,0,0.0,0,0.0
+2026-01-24,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Mobile,86,6,3.55,0,0.0
+2026-01-24,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Desktop,46,1,0.78,0,0.0
+2026-01-24,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Tablet,12,0,0.0,0,0.0
+2026-01-24,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Mobile,61,4,4.11,0,0.0
+2026-01-24,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Desktop,51,3,3.9,0,0.0
+2026-01-24,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Tablet,11,0,0.0,0,0.0
+2026-01-25,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Mobile,114,4,2.75,0,0.0
+2026-01-25,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Desktop,86,5,3.98,0,0.0
+2026-01-25,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Tablet,15,2,1.25,0,0.0
+2026-01-25,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Mobile,117,9,6.72,0,0.0
+2026-01-25,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Desktop,79,4,4.18,0,0.0
+2026-01-25,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Tablet,6,1,0.68,0,0.0
+2026-01-25,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Mobile,92,3,1.28,0,0.0
+2026-01-25,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Desktop,57,2,0.99,0,0.0
+2026-01-25,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Tablet,8,0,0.0,0,0.0
+2026-01-25,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Mobile,104,7,3.7,0,0.0
+2026-01-25,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Desktop,70,1,0.66,0,0.0
+2026-01-25,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Tablet,16,0,0.0,0,0.0
+2026-01-25,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Mobile,103,5,5.14,0,0.0
+2026-01-25,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Desktop,70,2,2.45,1,260.72
+2026-01-25,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Tablet,13,0,0.0,0,0.0
+2026-01-25,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Mobile,94,5,4.19,2,475.21
+2026-01-25,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Desktop,51,1,0.95,0,0.0
+2026-01-25,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Tablet,13,0,0.0,0,0.0
+2026-01-25,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Mobile,66,7,4.72,1,74.02
+2026-01-25,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Desktop,45,0,0.0,0,0.0
+2026-01-25,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Tablet,10,1,0.63,0,0.0
+2026-01-25,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Mobile,64,1,0.36,0,0.0
+2026-01-25,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Desktop,47,2,1.01,0,0.0
+2026-01-25,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Tablet,10,0,0.0,0,0.0
+2026-01-25,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Mobile,91,5,3.32,1,73.67
+2026-01-25,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Desktop,64,2,1.42,0,0.0
+2026-01-25,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Tablet,9,0,0.0,0,0.0
+2026-01-25,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Mobile,54,2,2.07,0,0.0
+2026-01-25,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Desktop,46,1,1.22,0,0.0
+2026-01-25,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Tablet,8,0,0.0,0,0.0
+2026-01-26,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Mobile,113,1,0.62,0,0.0
+2026-01-26,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Desktop,75,2,1.68,0,0.0
+2026-01-26,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Tablet,13,0,0.0,0,0.0
+2026-01-26,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Mobile,105,8,6.36,0,0.0
+2026-01-26,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Desktop,67,3,3.06,0,0.0
+2026-01-26,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Tablet,6,0,0.0,0,0.0
+2026-01-26,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Mobile,80,5,2.25,0,0.0
+2026-01-26,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Desktop,59,3,1.61,1,35.86
+2026-01-26,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Tablet,10,0,0.0,0,0.0
+2026-01-26,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Mobile,70,1,0.61,0,0.0
+2026-01-26,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Desktop,56,3,2.16,0,0.0
+2026-01-26,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Tablet,6,2,1.08,1,81.48
+2026-01-26,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Mobile,83,2,1.91,0,0.0
+2026-01-26,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Desktop,58,1,1.15,0,0.0
+2026-01-26,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Tablet,6,0,0.0,0,0.0
+2026-01-26,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Mobile,75,3,2.61,0,0.0
+2026-01-26,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Desktop,45,1,1.06,0,0.0
+2026-01-26,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Tablet,11,0,0.0,0,0.0
+2026-01-26,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Mobile,83,5,3.48,0,0.0
+2026-01-26,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Desktop,43,2,1.81,0,0.0
+2026-01-26,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Tablet,9,0,0.0,0,0.0
+2026-01-26,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Mobile,63,4,1.65,0,0.0
+2026-01-26,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Desktop,47,2,0.92,0,0.0
+2026-01-26,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Tablet,12,0,0.0,0,0.0
+2026-01-26,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Mobile,71,4,2.61,0,0.0
+2026-01-26,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Desktop,50,1,0.8,1,85.26
+2026-01-26,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Tablet,6,0,0.0,0,0.0
+2026-01-26,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Mobile,64,2,2.14,0,0.0
+2026-01-26,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Desktop,41,1,1.29,0,0.0
+2026-01-26,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Tablet,5,0,0.0,0,0.0
+2026-01-27,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Mobile,106,4,2.69,0,0.0
+2026-01-27,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Desktop,69,3,2.27,1,124.81
+2026-01-27,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Tablet,16,0,0.0,0,0.0
+2026-01-27,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Mobile,97,10,7.73,0,0.0
+2026-01-27,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Desktop,68,3,2.91,0,0.0
+2026-01-27,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Tablet,6,0,0.0,0,0.0
+2026-01-27,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Mobile,89,5,2.31,0,0.0
+2026-01-27,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Desktop,48,4,2.25,0,0.0
+2026-01-27,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Tablet,13,0,0.0,0,0.0
+2026-01-27,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Mobile,88,4,2.22,0,0.0
+2026-01-27,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Desktop,50,1,0.64,0,0.0
+2026-01-27,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Tablet,11,1,0.54,0,0.0
+2026-01-27,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Mobile,93,7,7.16,2,472.08
+2026-01-27,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Desktop,60,2,2.41,0,0.0
+2026-01-27,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Tablet,13,1,0.81,0,0.0
+2026-01-27,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Mobile,62,2,1.76,0,0.0
+2026-01-27,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Desktop,54,4,4.42,0,0.0
+2026-01-27,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Tablet,9,0,0.0,0,0.0
+2026-01-27,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Mobile,81,3,2.22,0,0.0
+2026-01-27,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Desktop,41,2,1.75,0,0.0
+2026-01-27,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Tablet,8,0,0.0,0,0.0
+2026-01-27,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Mobile,54,4,1.58,0,0.0
+2026-01-27,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Desktop,47,1,0.45,0,0.0
+2026-01-27,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Tablet,5,0,0.0,0,0.0
+2026-01-27,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Mobile,74,4,2.5,0,0.0
+2026-01-27,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Desktop,53,6,4.85,1,79.57
+2026-01-27,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Tablet,9,1,0.56,0,0.0
+2026-01-27,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Mobile,54,2,2.14,0,0.0
+2026-01-27,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Desktop,44,2,2.51,0,0.0
+2026-01-27,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Tablet,7,0,0.0,0,0.0
+2026-01-28,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Mobile,117,9,5.94,0,0.0
+2026-01-28,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Desktop,86,3,2.33,0,0.0
+2026-01-28,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Tablet,12,0,0.0,0,0.0
+2026-01-28,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Mobile,97,8,6.33,0,0.0
+2026-01-28,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Desktop,75,6,5.96,1,71.05
+2026-01-28,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Tablet,11,0,0.0,0,0.0
+2026-01-28,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Mobile,88,6,2.5,0,0.0
+2026-01-28,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Desktop,67,1,0.56,0,0.0
+2026-01-28,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Tablet,15,1,0.37,0,0.0
+2026-01-28,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Mobile,77,7,3.71,1,78.77
+2026-01-28,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Desktop,46,1,0.64,0,0.0
+2026-01-28,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Tablet,15,4,2.12,0,0.0
+2026-01-28,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Mobile,91,7,6.84,0,0.0
+2026-01-28,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Desktop,68,3,3.72,0,0.0
+2026-01-28,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Tablet,6,0,0.0,0,0.0
+2026-01-28,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Mobile,79,4,3.5,0,0.0
+2026-01-28,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Desktop,41,3,3.28,0,0.0
+2026-01-28,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Tablet,8,1,0.76,0,0.0
+2026-01-28,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Mobile,71,1,0.76,0,0.0
+2026-01-28,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Desktop,40,0,0.0,0,0.0
+2026-01-28,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Tablet,12,0,0.0,0,0.0
+2026-01-28,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Mobile,70,5,1.88,0,0.0
+2026-01-28,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Desktop,44,2,0.95,1,36.37
+2026-01-28,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Tablet,11,0,0.0,0,0.0
+2026-01-28,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Mobile,65,3,1.78,0,0.0
+2026-01-28,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Desktop,33,1,0.8,0,0.0
+2026-01-28,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Tablet,8,0,0.0,0,0.0
+2026-01-28,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Mobile,72,4,4.3,0,0.0
+2026-01-28,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Desktop,39,0,0.0,0,0.0
+2026-01-28,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Tablet,5,1,0.83,0,0.0
+2026-01-29,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Mobile,127,7,4.55,2,235.43
+2026-01-29,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Desktop,78,5,4.23,1,110.38
+2026-01-29,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Tablet,17,4,2.54,0,0.0
+2026-01-29,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Mobile,86,7,5.89,0,0.0
+2026-01-29,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Desktop,82,6,6.24,1,71.86
+2026-01-29,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Tablet,9,1,0.77,0,0.0
+2026-01-29,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Mobile,93,3,1.22,1,34.49
+2026-01-29,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Desktop,57,2,1.11,0,0.0
+2026-01-29,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Tablet,10,1,0.38,0,0.0
+2026-01-29,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Mobile,90,3,1.73,1,80.4
+2026-01-29,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Desktop,72,4,2.72,0,0.0
+2026-01-29,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Tablet,9,0,0.0,0,0.0
+2026-01-29,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Mobile,90,5,4.83,0,0.0
+2026-01-29,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Desktop,61,2,2.28,0,0.0
+2026-01-29,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Tablet,8,0,0.0,0,0.0
+2026-01-29,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Mobile,77,3,2.65,0,0.0
+2026-01-29,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Desktop,62,1,1.09,0,0.0
+2026-01-29,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Tablet,8,0,0.0,0,0.0
+2026-01-29,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Mobile,67,4,3.06,0,0.0
+2026-01-29,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Desktop,51,4,3.36,1,76.82
+2026-01-29,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Tablet,7,0,0.0,0,0.0
+2026-01-29,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Mobile,47,5,1.99,0,0.0
+2026-01-29,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Desktop,38,1,0.47,0,0.0
+2026-01-29,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Tablet,10,0,0.0,0,0.0
+2026-01-29,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Mobile,70,4,2.61,1,70.68
+2026-01-29,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Desktop,41,1,0.77,0,0.0
+2026-01-29,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Tablet,11,1,0.52,0,0.0
+2026-01-29,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Mobile,54,1,1.07,0,0.0
+2026-01-29,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Desktop,32,0,0.0,0,0.0
+2026-01-29,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Tablet,10,0,0.0,0,0.0
+2026-01-30,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Mobile,106,2,1.23,0,0.0
+2026-01-30,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Desktop,69,7,6.05,0,0.0
+2026-01-30,Search | Fitness Store | UK,Search,Home Gym,best home gym equipment,Phrase,Tablet,17,0,0.0,0,0.0
+2026-01-30,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Mobile,109,3,2.38,0,0.0
+2026-01-30,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Desktop,96,5,5.28,1,73.13
+2026-01-30,Search | Fitness Store | UK,Search,Strength Training,adjustable dumbbells,Exact,Tablet,15,0,0.0,0,0.0
+2026-01-30,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Mobile,101,9,3.69,0,0.0
+2026-01-30,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Desktop,59,5,2.56,0,0.0
+2026-01-30,Search | Fitness Store | UK,Search,Yoga,buy yoga mat,Phrase,Tablet,13,0,0.0,0,0.0
+2026-01-30,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Mobile,76,4,2.16,0,0.0
+2026-01-30,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Desktop,60,3,2.01,0,0.0
+2026-01-30,Search | Fitness Store | UK,Search,Strength Training,resistance bands set,Exact,Tablet,15,1,0.5,0,0.0
+2026-01-30,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Mobile,81,4,3.65,0,0.0
+2026-01-30,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Desktop,51,1,1.18,0,0.0
+2026-01-30,Search | Fitness Store | UK,Search,Cardio,treadmill for home,Phrase,Tablet,17,1,0.92,0,0.0
+2026-01-30,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Mobile,84,7,5.54,0,0.0
+2026-01-30,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Desktop,45,4,4.16,0,0.0
+2026-01-30,Search | Fitness Store | UK,Search,Cardio,exercise bike,Broad,Tablet,10,0,0.0,0,0.0
+2026-01-30,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Mobile,67,4,2.97,0,0.0
+2026-01-30,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Desktop,47,1,0.91,0,0.0
+2026-01-30,Search | Fitness Store | UK,Search,Strength Training,foldable weight bench,Phrase,Tablet,5,0,0.0,0,0.0
+2026-01-30,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Mobile,56,3,1.24,0,0.0
+2026-01-30,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Desktop,46,3,1.5,1,34.6
+2026-01-30,Search | Fitness Store | UK,Search,Yoga,yoga blocks,Exact,Tablet,10,0,0.0,0,0.0
+2026-01-30,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Mobile,67,3,1.73,1,85.63
+2026-01-30,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Desktop,45,2,1.43,1,72.9
+2026-01-30,Search | Fitness Store | UK,Search,Strength Training,kettlebell set,Phrase,Tablet,6,0,0.0,0,0.0
+2026-01-30,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Mobile,53,3,3.13,0,0.0
+2026-01-30,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Desktop,44,1,1.32,0,0.0
+2026-01-30,Search | Fitness Store | UK,Search,Cardio,rowing machine,Broad,Tablet,10,0,0.0,0,0.0
