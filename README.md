@@ -26,7 +26,7 @@ Dashboard – Overall Performance
 
 Dashboard – Keyword and Device Analysis
 
-**Interactive Dashboard:** 
+**Interactive Dashboard:** https://github.com/dhruvisoni3/Google_Ads_Campaign_Performance_Analysis_Excel-Google-Looker-Studio./blob/main/Google_Ad_Deshboard_Recording1-ezgif.com-optimize.gif
 
 ## Business Objectives
 
