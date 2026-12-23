@@ -334,25 +334,6 @@ Some of the key areas I focused on were:
 
 One important learning point was that calculated metrics such as average CPC and ROAS should be calculated using aggregated totals rather than simply averaging individual row-level values.
 
-## Project Structure
-
-The repository is organised as follows:
-
-google-ads-performance-analysis/
-│
-├── data/
-│   ├── google_ads_campaign_dataset.xlsx
-│   ├── google_ads_campaign_data.csv
-│   ├── daily-summary.csv
-│   ├── keyword-analysis.csv
-│   └── device-analysis.csv
-│
-├── screenshots/
-│   ├── dashboard-overview.png
-│   └── dashboard-analysis.png
-│
-└── README.md
-
 ## How to Explore This Project
 
 If you would like to explore the analysis:
